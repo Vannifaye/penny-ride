@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="62" viewBox="0 0 340 62" role="img" aria-label="下载 Android APK · penny.14">
+  <defs>
+    <linearGradient id="p"><stop stop-color="#ffc2e1"/><stop offset=".5" stop-color="#d5caff"/><stop offset="1" stop-color="#ade3ff"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="338" height="60" rx="30" fill="url(#p)" stroke="#9187bd"/>
+  <path d="M36 19v17m-7-7 7 7 7-7M25 36v6h22v-6" fill="none" stroke="#241b40" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="system-ui,sans-serif" font-weight="700">
+    <text x="60" y="38" font-size="18" fill="#241b40">下载 Android APK</text>
+    <rect x="229" y="15" width="94" height="32" rx="16" fill="#241b40"/>
+    <text x="276" y="36" font-size="14" fill="white" text-anchor="middle">penny.14</text>
+  </g>
+</svg>

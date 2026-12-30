@@ -5,6 +5,11 @@
 <p align="center">把想法记在小屋里，让 Penny 陪你用手机。</p>
 <p align="center">中文 Android 应用 · ChatGPT 实时语音 · 智谱 AutoGLM · 通义千问</p>
 
+<p align="center">
+  <a href="https://raw.githubusercontent.com/Vannifaye/penny-ride/64094bdd78e77ad4a3e594e10e860731e9aec89c/Penny-Ride-0.1.28-penny.14.apk"><img src="docs/download.svg" width="340" alt="下载 Android APK · penny.14"></a>
+</p>
+<p align="center">Android 13+ · ARM 手机 · 约 23 MB · <a href="#校验安装包">校验安装包</a></p>
+
 Penny Ride 是基于 [Joyride](https://github.com/fundotinc/joyride) 的独立修改版。感谢 **Thomas Dimson 和所有 Joyride 贡献者** 开放源码，让这个项目有了起点。[原始版本与许可](UPSTREAM.md)
 
 ![Penny 小屋与通义千问设置示意图](docs/guide.png)
@@ -51,6 +56,10 @@ Penny Ride 是基于 [Joyride](https://github.com/fundotinc/joyride) 的独立�
 - 自定义模式不会自动上传小屋记录。窗口里可见的文字和图片也会出现在截图中。敏感输入、受保护窗口及系统界面可能无法分析。关闭助手不会撤销系统无障碍授权。
 - ChatGPT 会话沿用上游的语音与控制机制，涉及麦克风、屏幕和应用操作。请按需授权并在使用完毕后停止。系统可能延迟本地提醒。
 - 当前版本为实验版。自定义接口的请求构造与返回解析使用模拟数据测试，未完成两家真实账号与真机端到端验证。
+
+## 校验安装包
+
+penny.14 的 SHA-256 为 `ebf7afe3b97dc4114191a53e4e471e1543bf7ebb823bc092d29e3450c500393c`。
 
 ## 从源码运行
 
