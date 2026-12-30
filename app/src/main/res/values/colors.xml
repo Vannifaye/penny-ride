@@ -1,0 +1,18 @@
+<resources>
+    <color name="canvas">#0D0D11</color>
+    <color name="surface">#202026</color>
+    <color name="surface_stroke">#414149</color>
+    <color name="text_primary">#FCFBFF</color>
+    <color name="text_secondary">#BBBAC5</color>
+    <color name="accent">#BAE6FF</color>
+    <color name="action_start">#FFBDE6</color>
+    <color name="action_center">#D3C3FF</color>
+    <color name="action_end">#98E2FF</color>
+    <color name="on_action">#241B40</color>
+    <color name="control_top">#514B83</color>
+    <color name="control_base">#171625</color>
+    <color name="stop_top">#AE4168</color>
+    <color name="stop_base">#682444</color>
+    <color name="focus_glow">#667F60ED</color>
+    <color name="badge">#7250BD</color>
+</resources>

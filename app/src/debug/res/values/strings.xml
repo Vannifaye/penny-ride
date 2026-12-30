@@ -1,0 +1,5 @@
+<resources>
+    <!-- Distinguish the two services when testing alongside a release install. -->
+    <string name="app_name" translatable="false">Penny Ride 开发版</string>
+    <string name="controls_name" translatable="false">Penny Ride 控制服务（开发版）</string>
+</resources>

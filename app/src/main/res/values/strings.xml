@@ -1,0 +1,60 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name" translatable="false">Penny Ride</string>
+    <string name="skydive_access_title">当前账号暂时无法使用 Skydive</string>
+    <string name="skydive_access_detail">Skydive 仅面向部分地区的 ChatGPT Pro 用户开放，暂不支持欧盟、瑞士和英国。<a href="https://openai.com/index/meet-skydive/">了解详情</a></string>
+    <string name="switch_account">切换账号或工作区</string>
+    <string name="controls_name">Penny Ride 控制服务</string>
+    <string name="controls_wait">正在连接 Penny Ride 控制服务…</string>
+    <string name="controls_timeout">无障碍服务已开启，仍在等待系统连接。请稍后点「开始」重试。</string>
+    <string name="controls_hint">打开「%1$s」主开关，无需开启快捷方式。\n若系统提示受限，请返回 Penny Ride。</string>
+    <string name="home_credit">Penny Ride\n本应用与 OpenAI 无隶属关系</string>
+    <string name="more_options">更多选项</string>
+    <string name="session_limit">会话时长上限</string>
+    <plurals name="session_minutes">
+        <item quantity="one">%1$d 分钟</item>
+        <item quantity="other">%1$d 分钟</item>
+    </plurals>
+    <string name="replay_setup">重新查看使用引导</string>
+    <string name="sign_out">退出登录</string>
+    <string name="widget_name">启动 Penny Ride</string>
+    <string name="widget_description">和 Penny 开始语音对话。</string>
+    <string name="add_widget">添加桌面小组件</string>
+    <string name="add_tile">添加到快捷设置</string>
+    <string name="tile_active">已开启</string>
+    <string name="tile_inactive">未开启</string>
+    <string name="tile_already_added">快捷设置中已有 Penny Ride。</string>
+    <string name="manual_tile">下拉打开快捷设置，点「编辑」，添加 Penny Ride。</string>
+    <string name="manual_widget">长按桌面空白处，依次选择「小组件」→「Penny Ride」→「启动 Penny Ride」。</string>
+    <!-- The animation paints each dot independently. -->
+    <string name="connecting" tools:ignore="TypographyEllipsis">正在连接...</string>
+    <string name="listening">正在听</string>
+    <string name="mute_microphone">关闭麦克风</string>
+    <string name="unmute_microphone">打开麦克风</string>
+    <string name="microphone_muted">麦克风已关闭</string>
+    <string name="connecting_muted">正在连接，麦克风已关闭…</string>
+    <string name="voice_greeting">我们出发吧！</string>
+    <string name="working">正在处理</string>
+    <string name="access">会话期间，Penny Ride 会读取当前窗口内容，代你点按、滑动和编辑文字。语音屏幕共享需单独开启。自定义模式仅在你点分析时上传窗口截图，确认点按时在本机复核画面。要结束控制，请返回 Penny Ride，点「停止」。</string>
+    <string name="meet_joy">拆开包装，认识 Penny</string>
+    <string name="greeting">你好，我是 Penny。</string>
+    <string name="sharing_notice">使用期间，Penny Ride 会将麦克风收音和屏幕内容分享给 ChatGPT。</string>
+    <string name="enable_controls">开启「%1$s」后，Penny 就能帮你操作应用。请保持服务主开关开启，无需打开快捷方式。</string>
+    <string name="access_help_title">系统提示设置受限？</string>
+    <string name="access_help">请打开 Penny Ride 的「应用信息」页，而非「权限管理」。仅在系统提示受限时，点右上角 ⋮，选择<b>允许受限设置</b>。不同机型的菜单名称可能不同。</string>
+    <string name="open_app_info">打开应用信息</string>
+    <string name="retry_title">返回无障碍设置</string>
+    <string name="retry_help">点按「<b>^1</b>」，打开「使用 ^1」开关并阅读系统提示。</string>
+    <string name="still_blocked">仍然受限？</string>
+    <string name="open_accessibility">打开无障碍设置</string>
+    <string name="start_voice">开始 Penny Ride 语音会话</string>
+    <string name="stop_session">停止 Penny Ride</string>
+    <string name="session_active">Penny Ride 正在运行</string>
+    <string name="sign_in_channel">登录</string>
+    <string name="signing_in">正在登录 ChatGPT…</string>
+    <string name="return_to_finish">请返回 Penny Ride 完成登录。现在可以关闭此页面。</string>
+    <string name="login_cancelled">登录未完成。请返回 Penny Ride 重试。</string>
+    <string name="pill_timeout">已达到会话时长上限</string>
+    <string name="controls_restore">请保持「Penny Ride 控制服务」主开关开启。为防误触，可关闭该服务的「快捷方式」。结束会话时，回到应用点「停止」。</string>
+    <string name="controls_ready">无障碍控制已连接</string>
+    <string name="controls_disconnected">无障碍连接已断开，会话已停止。请检查服务主开关。</string>
+</resources>
