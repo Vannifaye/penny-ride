@@ -1,0 +1,38 @@
+name: Publish Penny Ride 14
+on:
+  push:
+    branches: [release/penny.14]
+permissions:
+  contents: write
+jobs:
+  release:
+    if: github.repository == 'Vannifaye/penny-ride'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: Vannifaye/penny-ride
+    steps:
+      - name: Verify signed APK and publish against the original source commit
+        shell: bash
+        run: |
+          set -euo pipefail
+          apk='Penny-Ride-0.1.28-penny.14.apk'
+          tag='v0.1.28-penny.14'
+          gh api -H "Accept: application/vnd.github.raw+json" "repos/$GH_REPO/git/blobs/a5abc5cf38af1ece8a213b769d56de674698d0e7" > "$apk"
+          echo 'ebf7afe3b97dc4114191a53e4e471e1543bf7ebb823bc092d29e3450c500393c  Penny-Ride-0.1.28-penny.14.apk' | sha256sum --check -
+          cat > notes.md <<'NOTES'
+          在 **Assets** 中选择 [Penny-Ride-0.1.28-penny.14.apk](https://github.com/Vannifaye/penny-ride/releases/download/v0.1.28-penny.14/Penny-Ride-0.1.28-penny.14.apk) 下载。适用于 Android 13 及以上的 ARM 手机。已安装同签名旧版的用户可直接覆盖安装。
+          
+          ### 试试 Penny Ride
+          
+          - 在 Penny 小屋里记事、收藏网页，设置日常提醒。
+          - 保留 ChatGPT 实时语音。从「••• → AI 模式」切换到智谱 AutoGLM 或通义千问，分别配置地址、模型和密钥。
+          - 自定义窗口分析需要 Android 14 及以上。点击分析会把当前窗口截图和任务发送给所选服务商，可能产生费用。请避开敏感信息。两家真实 API 尚未完成端到端验证。
+          
+          感谢 [Joyride 原作者和贡献者](https://github.com/fundotinc/joyride)。
+          
+          APK SHA-256 `ebf7afe3b97dc4114191a53e4e471e1543bf7ebb823bc092d29e3450c500393c`
+          NOTES
+          gh release create "$tag" "$apk" --draft --target 8fc5027957b94f36115b03fb759656b385859d4f --title "Penny Ride · penny.14 中文版" --notes-file notes.md
+          gh release edit "$tag" --draft=false --latest
