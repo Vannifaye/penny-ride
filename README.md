@@ -6,9 +6,9 @@
 <p align="center">中文 Android 应用 · ChatGPT 实时语音 · 智谱 AutoGLM · 通义千问</p>
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/Vannifaye/penny-ride/64094bdd78e77ad4a3e594e10e860731e9aec89c/Penny-Ride-0.1.28-penny.14.apk"><img src="docs/download.svg" width="340" alt="下载 Android APK · penny.14"></a>
+  <a href="https://github.com/Vannifaye/penny-ride/releases/download/v0.1.28-penny.14/Penny-Ride-0.1.28-penny.14.apk"><img src="docs/download.svg" width="340" alt="下载 Android APK · penny.14"></a>
 </p>
-<p align="center">Android 13+ · ARM 手机 · 约 23 MB · <a href="#校验安装包">校验安装包</a></p>
+<p align="center">Android 13+ · ARM 手机 · 约 23 MB · <a href="https://github.com/Vannifaye/penny-ride/releases/tag/v0.1.28-penny.14">版本说明</a> · <a href="#校验安装包">校验安装包</a></p>
 
 Penny Ride 是基于 [Joyride](https://github.com/fundotinc/joyride) 的独立修改版。感谢 **Thomas Dimson 和所有 Joyride 贡献者** 开放源码，让这个项目有了起点。[原始版本与许可](UPSTREAM.md)
 
